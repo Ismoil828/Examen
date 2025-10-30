@@ -1,0 +1,101 @@
+
+ .Zoopark{
+    background-color: blue;
+    border: 2px solid red;
+    border-radius: 23px;
+    text-align: center;
+}
+
+.Virtual{
+    text-align: center;
+}
+.{
+    width: 600px;
+    height: 300px;
+}
+.Hayvon{
+    background-color: yellow;
+    color: green;
+    padding: 10px;
+}
+
+.Zopark{
+    margin: 20px 10px;
+}
+.Zopark{
+    background-color: yellow;
+}
+.Zopark{
+    color: red;
+}
+.Zopark{
+    border-radius: 12px;
+    width: 80%;
+}
+.Zopark{
+    margin-top: 40px;
+}
+.komentary{
+    color: green;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+.komentary{
+    width: 80%;
+    padding: 4px;
+    margin-left: 5px;
+}
+.komentary{
+    margin-top: 40px;
+    margin-left: 10px;
+}
+.favourite{
+    color: green;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+.send{
+    width: 200px;
+    height: 50px;
+    background-color: blue;
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 16px;
+}
+.jadval{
+    margin-top: 50px;
+}
+.Jadval{
+    border: 2px solid white;
+    border-collapse: collapse;    
+    padding: 10px;
+    text-align: center;
+    color: white;
+}
+.Jadval{
+    background-color: yellow;
+    color: green;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.hayvon{
+    background-color: green;
+}
+.faktlar{
+    background-color: blue;
+}
+.yirtqich{
+  background-color: red;
+}
+.Fakt{
+    background-color: black;
+    color: white;
+}
+.oddiy fil{
+    color: green;
+}
+.fakt{
+    margin: 10px;
+    width: 80%;
+}
